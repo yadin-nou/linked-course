@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "rootDir": "./src", //Root directory for ts files
+    "outDir": "./dist", //Output directory (here same as TS file)
+    "module": "ES6", //Modle System
+    "target": "ES6", //Javascript vesion
+    "lib": ["ES2015", "DOM"], //Add ES2015 and DOM
+    "esModuleInterop": true,
+    "strict": true //Enable strict type checking
+  },
+  "include": ["src"]
+}
