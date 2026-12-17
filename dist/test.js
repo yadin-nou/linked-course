@@ -39,4 +39,12 @@ class Stack {
 const st = new Stack();
 [1, 2, 3, 4].forEach((dt) => st.pushAsingleData(dt));
 st.pushManyData([5, 4, 6, 7]);
-console.log(st.getData());
+console.table(st.getData());
+console.table(st.pop());
+/* Two or more placeholdrs */
+const pair = (a, b) => {
+    return [a, b];
+};
+console.table(pair(111, "srey"));
+const a = { data: "anything" };
+const b = { data: 3 };
